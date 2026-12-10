@@ -1,0 +1,22 @@
+# секреты и локальное окружение
+.env
+.venv/
+.tmp/
+scratch/
+tmp/
+.pysite/
+.ipython/
+.jupyter/
+.clearml_cache/
+.clearml_session/
+.chrome-*/
+logs/
+_analysis/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# сгенерированные данные и артефакты запусков
+data/
+reports/
+!reports/.gitkeep

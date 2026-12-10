@@ -1,0 +1,20 @@
+# --- ML stack (case "Моделирование предрасположенности клиентов") ---
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+xgboost>=2.0
+optbinning>=1.0
+matplotlib>=3.8
+seaborn>=0.13
+pyarrow>=15.0
+joblib>=1.4
+
+# --- experiment tracking ---
+clearml>=1.16
+python-dotenv>=1.0
+
+# --- notebooks (execution / reproducibility) ---
+nbformat>=5.9
+nbclient>=0.10
+nbconvert>=7.14
+ipykernel>=6.29
